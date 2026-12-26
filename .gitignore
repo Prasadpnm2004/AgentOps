@@ -1,0 +1,41 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+
+# Build and packaging artifacts
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Test, lint, and type-check caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# SQLite runtime files
+*.db
+*.db-wal
+*.db-shm
+
+# Secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Windows OS noise
+Thumbs.db
+desktop.ini
